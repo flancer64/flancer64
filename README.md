@@ -1,7 +1,6 @@
 ### My Contacts
 
 * email: alex@flancer32.com
-* skype: alex.gusev.work
 * telegram: @wiredgeese
 
 <!--
