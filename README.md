@@ -1,5 +1,7 @@
 # Alex Gusev
 
+<img src="https://komarev.com/ghpvc/?username=flancer64&style=flat-square&color=blue" alt="Profile views"/>
+
 Independent software engineer based in Riga, Latvia, with over 25 years of experience in IT. Founder of [F. Lancer, SIA](https://company.lursoft.lv/en/f-lancer/40103303120).
 
 ## Agent-First Web Application Development
@@ -69,6 +71,6 @@ I deliver source code and technical documentation on non-exclusive terms, prefer
 
 Have a project in mind? Send me a written description.
 
-- Email: [alex@flancer32.com](mailto:alex@flancer32.com)
+- Email: [alex@flancer64.com](mailto:alex@flancer64.com)
 - Telegram: [@wiredgeese](https://t.me/wiredgeese)
 - Website: [wiredgeese.com](https://wiredgeese.com/)
