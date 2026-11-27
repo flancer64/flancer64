@@ -1,73 +1,74 @@
 # Alex Gusev
 
+Independent software engineer based in Riga, Latvia, with over 25 years of experience in IT. Founder of [F. Lancer, SIA](https://company.lursoft.lv/en/f-lancer/40103303120).
 
-<img src="https://komarev.com/ghpvc/?username=flancer64&style=flat-square&color=blue" alt="Profile views"/>
+## Agent-First Web Application Development
 
+I build JavaScript web applications with AI agents and design them for continued development by AI agents, including after handover to the client.
 
-Independent web application architect and developer based in Riga, Latvia. Founder of **F. Lancer, SIA**.
+I'm available for paid projects involving:
 
-I have more than 25 years of professional experience in IT, including web application architecture, backend development, databases, integrations, and production deployment. My current work focuses on JavaScript, Node.js, PWA, browser-based systems, and controlled development with AI agents.
+- Web applications (SSR, SSG, SPA, PWA).
+- AI agent integration with applications and digital resources through MCP and OAuth.
+- Technical prototypes and MVPs.
+- Application deployment on Ubuntu VPS.
 
-## Current focus
+I prefer small and medium-sized projects that grow from an MVP. Each development iteration has an agreed scope, price, deliverable and acceptance criteria.
 
-I see the browser as more than a frontend runtime. It is becoming a personal distributed operating environment for applications that follow the user across smartphones, tablets, laptops, and desktop computers.
+You receive working software, source code, tests, architectural documentation and context for further development with AI agents.
 
-I am interested in systems where the browser provides a persistent application layer, while computation, data, services, and AI agents remain distributed across devices and infrastructure.
+## Engineering approach
 
-## TeqFW — Tequila Framework
+All my current software has been built by AI coding agents under my direction: Tequila Framework, TeqCMS, PDE Network and the four websites listed below. I have not written code manually since February 2026.
 
-[TeqFW](https://github.com/teqfw) is my main engineering project: an architectural platform that brings established enterprise practices from Java, PHP, and .NET ecosystems into native JavaScript applications.
+I define the architecture, constraints and acceptance criteria, direct the agents, verify their work and take responsibility for the result.
 
-Its foundations include:
+My technology stack is native JavaScript, Node.js, browser APIs and my own open-source components. My architectural focus is distributed, browser-based applications rather than high-load server systems.
 
-- modular application architecture;
-- dependency injection and explicit contracts;
-- late binding and controlled composition;
-- framework-level support for cross-cutting concerns;
-- agent-oriented package structure and documentation;
-- no mandatory transpilation or language extensions.
+## Current projects
 
-Since version 2, TeqFW packages have been implemented and maintained primarily by AI coding agents, including Codex and OpenCode with DeepSeek models.
+<table>
+  <tr>
+    <td width="48" align="center" valign="top">
+      <img src="https://teqfw.com/favicon.ico" alt="TeqFW icon" width="32" height="32" />
+    </td>
+    <td valign="top">
+      <strong><a href="https://teqfw.com/">Tequila Framework</a></strong> — my foundation for agent-first application development: isomorphic JavaScript, dependency injection, late binding, modular monolith architecture and declarative data modelling. <a href="https://github.com/teqfw">GitHub</a>.
+    </td>
+  </tr>
+  <tr>
+    <td width="48" align="center" valign="top">
+      <img src="https://teqfw.com/favicon.ico" alt="TeqCMS icon" width="32" height="32" />
+    </td>
+    <td valign="top">
+      <strong><a href="https://cms.teqfw.com/">TeqCMS</a></strong> — an agent-first CMS built around Markdown, bringing the web back to its roots in text and hyperlinks. It powers four websites: <a href="https://cms.teqfw.com/">TeqCMS</a>, <a href="https://teqfw.com/">TeqFW</a>, <a href="https://wiredgeese.com/">Wired Geese</a> and <a href="https://pde.network/">PDE Network</a>.
+    </td>
+  </tr>
+  <tr>
+    <td width="48" align="center" valign="top">
+      <img src="https://garage.gate.pde.network/office/assets/img/pde-icon.png" alt="PDE icon" width="32" height="32" />
+    </td>
+    <td valign="top">
+      <strong><a href="https://pde.network/">PDE Network</a></strong> — an independent product under active development that enables people to grant AI agents controlled access to their digital resources through MCP and OAuth.
+    </td>
+  </tr>
+</table>
 
-This is not autonomous development. I define the architecture, intent, constraints, cognitive context, and acceptance criteria. Agents analyse repositories, implement changes, update documentation, run tests, and provide verifiable results. Final decisions and responsibility remain with me.
+## Research and books
 
-TeqFW is therefore both **built by AI agents** and **designed for further development by agents**.
+I am developing ADSM, an approach to controlled software development with AI agents, based on my own engineering practice.
 
-## Controlled AI-agent development
+- Controlled Software Development with AI Agents — [English](https://leanpub.com/adsm-en) and [Russian](https://leanpub.com/adsm-ru).
+- The Browser as an Operating System for Building Modern Applications — a printed book in Russian, BHV Publishing, 2026. [Publisher](https://bhv.ru/product/brauzer-kak-operatsionnaya-sistema-dlya-razrabotki-sovremennyh-prilozhenij/) · [Bookshop](https://bukinist.de/azon-market/ru/khudozhestvennaya-literatura/466570-brauzer-kak-operacionnaya-sistema-dlya-razrabotki-sovremennykh-prilozhenij-9785977521598.html).
 
-I am developing two related approaches:
+## Working with me
 
-- **ADSM** — a methodology for controlled software development with AI agents;
-- **GitHub Flows** — orchestration of agent work through issues, repositories, commits, tests, reviews, and verifiable artefacts.
+I work asynchronously through written communication. Written English is AI-assisted; my spoken language is Russian.
 
-The central idea is to use AI agents as implementation partners while keeping intent, architecture, verification, and responsibility under human control.
+I deliver source code and technical documentation on non-exclusive terms, preferably under Apache 2.0 for the code. Further development can be arranged as separate paid iterations.
 
-## Book
-
-I am the author of the Russian-language book:
-
-**“The Browser as an Operating System for Building Modern Applications”**  
-BHV Publishing, 2026
-
-The book presents the browser as a universal personal operating environment for modern distributed applications.
-
-[Book page at BHV Publishing](https://bhv.ru/product/brauzer-kak-operatsionnaya-sistema-dlya-razrabotki-sovremennyh-prilozhenij/)
-
-## Collaboration
-
-I am interested in paid pilot projects, architecture work, product development, and long-term partnerships involving:
-
-- enterprise-grade JavaScript and Node.js systems;
-- browser-based and distributed applications;
-- PWA, offline-first, and cross-device architecture;
-- controlled AI-agent development;
-- modular platforms and dependency injection;
-- technical products designed for both human developers and AI agents.
-
-I can contribute as a hands-on developer, software architect, technical partner, or independent consultant—from concept and architecture to implementation, verification, and production deployment.
-
-## Contacts
+Have a project in mind? Send me a written description.
 
 - Email: [alex@flancer32.com](mailto:alex@flancer32.com)
 - Telegram: [@wiredgeese](https://t.me/wiredgeese)
-- Website: [wiredgeese.com](https://wiredgeese.com)
+- Website: [wiredgeese.com](https://wiredgeese.com/)
